@@ -1,0 +1,1 @@
+JKI State Machine Editor is an open source project maintained by [JKI](http://jki.net). To submit bugs, feature requests, or contributions, please [submit an issue](https://github.com/JKISoftware/JKI-State-Machine-Editor/issues/new) to the project tracker.
