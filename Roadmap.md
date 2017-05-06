@@ -1,4 +1,4 @@
-Here are some ideas under consideration:
+Here are some ideas under consideration. We are working to migrate this list into the [Issue Tracker](https://github.com/JKISoftware/JKI-State-Machine-Editor/issues).
 
 ## Some Bugs
 - When switching frames in the tree - it seems to switch back and then back, again
