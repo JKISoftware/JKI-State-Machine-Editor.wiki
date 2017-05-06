@@ -2,5 +2,5 @@
 
 Welcome to the JKI-State-Machine-Editor wiki!
 
-- [Main Project Page](https://github.com/JKISoftware/JKI-State-Machine-Editor)
+- [Main Project Page](https://github.com/JKISoftware/JKI-State-Machine-Editor) - download, tutorial video, etc.
 - [Roadmap](https://github.com/JKISoftware/JKI-State-Machine-Editor/wiki/Roadmap) - Ideas being considered
