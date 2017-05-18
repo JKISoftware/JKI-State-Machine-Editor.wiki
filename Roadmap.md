@@ -39,7 +39,12 @@ Here are some ideas under consideration. We are working to migrate this list int
   - Edit State String dialog Pop-up dialog could provide an easier way to add/remove/reorder items
   - An area on the helper tool could allow editing the string constant by representing it as a listbox.
 - Add Dynamic Events Registration (outside on the left) -- Jim has been working on this in the API.
+- View/Edit state frame (Case Structure) documentation -- would be nice to have an easy way/place to edit the documentation that shows up as a string decoration/comment at the top of the case structure frame. If this were added to the API, one could read the documentation programmatically, in order to generate HTML documentation.
+
+### JKI SMO Related
 - **Convert JKI SM to [JKI State Machine Object](https://github.com/JKISoftware/JKI-State-Machine-Objects) Process.vi** create the SMO class and add the necessary event registration and synchronization plumbing.
+- Introspect Event Registration - Ability to view which public events of other JKI SMO's have been registered for.
+- Add event handling -- if we're registered for public events, make it easy to create an event handler for events we're not handling.
 
 ### Run-Time Tools
 Note that these tools would probably require temporarily replacing the Parse State Queue function with one that has debugging features
