@@ -39,6 +39,7 @@ Here are some ideas under consideration. We are working to migrate this list int
   - Edit State String dialog Pop-up dialog could provide an easier way to add/remove/reorder items
   - An area on the helper tool could allow editing the string constant by representing it as a listbox.
 - Add Dynamic Events Registration (outside on the left) -- Jim has been working on this in the API.
+- **Convert JKI SM to [JKI State Machine Object](https://github.com/JKISoftware/JKI-State-Machine-Objects) Process.vi** create the SMO class and add the necessary event registration and synchronization plumbing.
 
 ### Run-Time Tools
 Note that these tools would probably require temporarily replacing the Parse State Queue function with one that has debugging features
