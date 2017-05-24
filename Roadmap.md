@@ -7,7 +7,6 @@ Here are some ideas under consideration. We are working to migrate this list int
 ## Wishlist (Ideas for Features and Changes)
 ### Editing Tools
 - Continue to build out the JKI SM API and replace instances of code in the JKI SM Editor that are not currently calling the API.
-- [**Remove “Refresh Tree”** right-click menu item](https://github.com/JKISoftware/JKI-State-Machine-Editor/issues/1) -- it seems that the tree refreshes itself well (it didn't always)
 - Select Multiple Frames and Perform Operations (lower priority, since it's not too common or difficult on-by-one)
   - **Select and Move Multiple Frames***
   - **Select and Delete Multiple Frames**
