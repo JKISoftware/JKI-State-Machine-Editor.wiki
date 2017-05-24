@@ -2,7 +2,6 @@ Here are some ideas under consideration. We are working to migrate this list int
 
 ## Some Bugs
 - When switching frames in the tree - it seems to switch back and then back, again
-- Drag and drop of items into a VI doesn't work when the JKI SM Editor is open (it seems to grab focus away before the drop occurs -- note that Jim fixed a similar problem with QuickDrop)
 
 ## Wishlist (Ideas for Features and Changes)
 ### Editing Tools
