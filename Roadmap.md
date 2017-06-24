@@ -13,7 +13,7 @@ Here are some ideas under consideration. We are working to migrate this list int
 - **Speed up renaming** of states (it seems like it takes a while and the VI block diagram flickers -- is there a defer block diagram updates?)
 - Complete **unit test coverage** of the JKI SM API
 - Move JKI SM API into its own project/package (but, not too soon)
-- **Rename Section (Category) Renames State Frames** in that Category (including in all state string constants)
+- [Isseu #31] **Rename Section (Category) Renames State Frames** in that Category (including in all state string constants)
 - **Undo** JKI SM Helper operations like: sorting, inserting, renaming, deleting, etc. -- Note that deleting a frame does not have any way to undo. It appears that this is implemented in the Editor tool (from the old CaseSelect tool), but it’s not presently working.
 - **JKI SM Analyzer and Clean Up** (could these be VI Analyzer-like plug-ins)
   - Left Justify All State Strings
