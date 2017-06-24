@@ -36,6 +36,7 @@ Here are some ideas under consideration. We are working to migrate this list int
   - An area on the helper tool could allow editing the string constant by representing it as a listbox.
 - Add Dynamic Events Registration (outside on the left) -- Jim has been working on this in the API.
 - View/Edit state frame (Case Structure) documentation -- would be nice to have an easy way/place to edit the documentation that shows up as a string decoration/comment at the top of the case structure frame. If this were added to the API, one could read the documentation programmatically, in order to generate HTML documentation.
+- Ability to add useful states like Defer Panel Updates >> True/FALSE via right-click menu (and script in the code)
 
 ### JKI SMO Related
 - **Convert JKI SM to [JKI State Machine Object](https://github.com/JKISoftware/JKI-State-Machine-Objects) Process.vi** create the SMO class and add the necessary event registration and synchronization plumbing.
