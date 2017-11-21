@@ -34,7 +34,6 @@ Here are some ideas under consideration. We are working to migrate this list int
   - right-click on a string constant and insert steps before/after from right-click menu
   - Edit State String dialog Pop-up dialog could provide an easier way to add/remove/reorder items
   - An area on the helper tool could allow editing the string constant by representing it as a listbox.
-- Add Dynamic Events Registration (outside on the left) -- Jim has been working on this in the API.
 - View/Edit state frame (Case Structure) documentation -- would be nice to have an easy way/place to edit the documentation that shows up as a string decoration/comment at the top of the case structure frame. If this were added to the API, one could read the documentation programmatically, in order to generate HTML documentation.
 - Ability to add useful states like Defer Panel Updates >> True/FALSE via right-click menu (and script in the code)
 
