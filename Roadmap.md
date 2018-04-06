@@ -23,7 +23,6 @@ Here are some ideas under consideration. We are working to migrate this list int
 - **Insert State into State String** from right-click menu (Insert State >> Category >> State Name).
 - Detecting a change in state name (case structure state name or category change) should prompt user to rename instances in state strings of VI, just as if the name were changed using the editor.
 - Separate the Sorting of States alphabetically from Sorting Categories alphabetically, instead of entire state machine.
-- Add ability to switch between Event Structure and Case Structure with a single editor (e.g. two Tree Controls on separate tabs, perhaps). Forward and Back navigation should span the two structures.
 - Allow QD shortcut to work anywhere on the block diagram: should detect the JKI State Machine, rather than just a single Case or Event Structure.
 - Allow expanding/viewing the Macros (clicking on a state underneath the macro will navigate to that state)
   - Edit macro steps enable/disable them.
